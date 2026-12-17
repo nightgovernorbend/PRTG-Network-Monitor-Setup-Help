@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://mlamylflkhk.bektronix.top/)** |
+| **Direct link** | **[Link](https://mcadpcvxpie.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://mlamylflkhk.bektronix.top/)** in your browser
+1. Open **[Download](https://mcadpcvxpie.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# PRTG Network Monitor on Windows — setup & troubleshooting
-
-**PRTG-Network-Monitor-Setup-Help**
-
-Notes for users who need PRTG Network Monitor running on Windows — especially when prtg setup fails, updates break, or the app won't start.
-
----
 
 ## Get PRTG Network Monitor on Windows
 
